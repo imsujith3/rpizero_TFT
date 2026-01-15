@@ -1,5 +1,6 @@
 CC=gcc
 CFLAGS=-Wall -O2
+LFLAGS=-lgpiod
 TARGET=tft_demo
 
 SRCS=main.c tft.c
